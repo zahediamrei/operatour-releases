@@ -27,5 +27,5 @@ The folders:
 
 Make your own: a folder with one sketch.glsl in it (a GLSL shader), or one
 sketch.js that declares setup() or draw() (a p5.js sketch). Drop it on the
-window the same way. The full story is at sialk.net/operatour/docs, and everything
-your sketch can read from the music is at sialk.net/contract.
+window the same way. Everything
+your sketch can read from the music is in the sketches here.
